@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aditya Raj Yadav – Backend &amp; GenAI Engineer</title>
+<meta name="claude:search" content="Personal developer portfolio of Aditya Raj Yadav, a backend and GenAI engineering undergraduate. Shows a fintech internship, RAG and agentic AI projects, skills, and competitive programming profiles, with contact links. Similar to a developer resume website.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Backend developer and GenAI engineer. Fintech internship at Paisabazaar, RAG and agentic AI projects, 700+ DSA problems solved.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fb;--surface:#ffffff;--ink:#141b2d;--muted:#56607a;--line:#dbe0ee;--accent:#3b5bff;--accent-ink:#ffffff;--warm:#c97a00;--glow:rgba(59,91,255,.14);
+--display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1526;--surface:#172039;--ink:#e9edf8;--muted:#9aa5c4;--line:#27314f;--accent:#7b92ff;--accent-ink:#0f1526;--warm:#ffb547;--glow:rgba(123,146,255,.16);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1526;--surface:#172039;--ink:#e9edf8;--muted:#9aa5c4;--line:#27314f;--accent:#7b92ff;--accent-ink:#0f1526;--warm:#ffb547;--glow:rgba(123,146,255,.16);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;letter-spacing:-.02em}
+nav{display:flex;gap:1.4rem;justify-content:flex-end;padding:1.1rem 0;font-size:.95rem;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--ink)}
+.hero{padding:3rem 0 2.5rem}
+.hero h1{font-size:clamp(2.8rem,8.5vw,6rem);font-weight:800;max-width:11ch}
+.hero p.lead{font-size:clamp(1.1rem,2.4vw,1.4rem);max-width:34rem;color:var(--muted);margin:1.4rem 0 1.8rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.75rem 1.3rem;border-radius:10px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{transform:translateY(-2px)}
+.btn{transition:transform .15s}
+.pipe{margin-top:3rem;display:flex;align-items:stretch;gap:0;overflow-x:auto;padding-bottom:.5rem}
+.pipe .node{flex:1 0 8.5rem;border:1.5px solid var(--line);background:var(--surface);padding:.9rem 1rem;border-radius:12px;position:relative}
+.pipe .node b{display:block;font:700 1rem var(--display)}
+.pipe .node span{font-size:.85rem;color:var(--muted)}
+.pipe .link{flex:0 0 2rem;align-self:center;height:2px;background:var(--line);position:relative;overflow:hidden}
+.pipe .link::after{content:"";position:absolute;inset:0;width:40%;background:var(--accent);transform:translateX(-120%);animation:flow 2.4s ease-in-out 1 forwards;animation-delay:calc(var(--i)*.45s + .4s)}
+.pipe .node{animation:lit 1s ease 1 both;animation-delay:calc(var(--i)*.45s + .2s)}
+@keyframes flow{to{transform:translateX(260%)}}
+@keyframes lit{0%{box-shadow:0 0 0 0 transparent}40%{box-shadow:0 0 0 6px var(--glow);border-color:var(--accent)}100%{box-shadow:0 0 0 0 transparent}}
+.note{font-size:.85rem;color:var(--muted);margin:.7rem 0 0}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1.6rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1rem}
+.stat{padding:1.1rem 0;border-top:3px solid var(--accent)}
+.stat b{display:block;font:800 2.2rem var(--display)}
+.stat span{color:var(--muted);font-size:.95rem}
+.about{max-width:42rem}
+.job{display:grid;grid-template-columns:12rem 1fr;gap:1.5rem}
+.job .when{color:var(--muted);font-size:.95rem}
+.job h3{font-size:1.5rem}
+.job .org{color:var(--warm);font-weight:600;margin:.2rem 0 .8rem}
+ul.tight{margin:0;padding-left:1.2rem}
+ul.tight li{margin:.45rem 0;max-width:46rem}
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.card{background:var(--surface);border:1.5px solid var(--line);border-radius:16px;padding:1.5rem;display:flex;flex-direction:column;gap:.9rem}
+.card h3{font-size:1.5rem}
+.card p{margin:0;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{font-size:.82rem;padding:.2rem .6rem;border-radius:999px;background:var(--glow);color:var(--ink);font-weight:500}
+.card a.more{margin-top:auto;font-weight:600;color:var(--accent)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.6rem 2rem}
+.skills h3{font-size:1.1rem;margin-bottom:.6rem}
+.coding{display:grid;grid-template-columns:repeat(auto-fit,minmax(11.5rem,1fr));gap:1rem}
+.coding a{display:block;text-decoration:none;background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:1.1rem}
+.coding a:hover{border-color:var(--accent)}
+.coding b{font:700 1.15rem var(--display);display:block}
+.coding span{font-size:.88rem;color:var(--muted)}
+.achv{margin-top:2rem}
+footer{padding:3.5rem 0 3rem;border-top:1px solid var(--line)}
+footer h2{font-size:clamp(2rem,5vw,3.4rem);margin-bottom:1rem}
+footer .small{color:var(--muted);font-size:.9rem;margin-top:2rem}
+.hero{position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:-4rem 0 auto 0;height:32rem;z-index:-1;background:radial-gradient(40rem 20rem at 12% 10%,var(--glow),transparent 70%),radial-gradient(30rem 18rem at 95% 0,rgba(201,122,0,.13),transparent 70%)}
+.hero::after{content:"";position:absolute;inset:-4rem 0 auto 0;height:26rem;z-index:-1;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px;-webkit-mask-image:linear-gradient(#000,transparent 85%);mask-image:linear-gradient(#000,transparent 85%)}
+.hero h1{background:linear-gradient(100deg,var(--ink) 45%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat b{color:var(--accent)}
+section h2::after{content:"";display:block;width:2.5rem;height:4px;border-radius:4px;background:var(--accent);margin-top:.6rem}
+.card{border-top:4px solid var(--accent);transition:transform .2s,border-color .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px var(--accent)}
+.job>div:last-child{border-left:2px solid var(--accent);padding-left:1.5rem}
+.coding a{transition:transform .2s,border-color .2s}
+.links{margin-top:auto;display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}
+.card .links a.more{margin-top:0}
+.card a.live{font-weight:600;background:var(--accent);color:var(--accent-ink);padding:.45rem 1rem;border-radius:8px;text-decoration:none}
+.card a.live:hover{opacity:.9}
+.coding a:hover{transform:translateY(-3px)}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.about-lead{font:700 clamp(1.5rem,3.2vw,2.1rem)/1.2 var(--display);margin:0 0 1rem;letter-spacing:-.02em}
+.about-text{color:var(--muted);margin:0 0 1.4rem;max-width:36rem}
+.focus{display:grid;gap:.8rem}
+.fcard{display:flex;gap:.9rem;align-items:flex-start;background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:.9rem 1rem}
+.fcard i{font-style:normal;font-size:1.4rem;line-height:1.3}
+.fcard b{display:block;font:700 1.05rem var(--display)}
+.fcard span{font-size:.92rem;color:var(--muted)}
+.code{margin:0;background:#0d1324;color:#cfd8f5;border-radius:16px;border:1px solid #27314f;overflow:hidden;box-shadow:0 24px 50px -24px var(--accent)}
+.code .bar{display:flex;gap:6px;padding:.7rem 1rem;background:#141c34}
+.code .bar i{width:11px;height:11px;border-radius:50%;background:#3a456b}
+.code pre{margin:0;padding:1.1rem 1.2rem;overflow-x:auto;font:.88rem/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.code .k{color:#7b92ff}.code .s{color:#ffb547}.code .c{color:#6f7ca6}
+@media (max-width:720px){.job,.proj,.about-grid{grid-template-columns:1fr}nav{justify-content:flex-start}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sections"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#coding">Coding</a><a href="#contact">Contact</a></nav>
+
+<header class="hero">
+<h1>Aditya Raj Yadav</h1>
+<p class="lead">Backend engineer who builds reliable APIs and grounded GenAI systems. I’ve worked on a fintech platform serving 50M+ users and I’m looking for SDE, Backend, and GenAI Engineer roles.</p>
+<div class="btns">
+<a class="btn primary" href="mailto:adityarajyadav1207@gmail.com">Email me</a>
+<a class="btn" href="tel:+919140992004">Call +91 91409 92004</a>
+<a class="btn" href="https://github.com/54aditya" target="_blank" rel="noopener">GitHub</a>
+</div>
+<div class="pipe" role="img" aria-label="RAG pipeline: PDF, chunks, embeddings, Qdrant search, cited answer">
+<div class="node" style="--i:0"><b>PDF</b><span>upload and parse</span></div><div class="link" style="--i:0"></div>
+<div class="node" style="--i:1"><b>Chunks</b><span>split the text</span></div><div class="link" style="--i:1"></div>
+<div class="node" style="--i:2"><b>Embeddings</b><span>Gemini vectors</span></div><div class="link" style="--i:2"></div>
+<div class="node" style="--i:3"><b>Qdrant</b><span>semantic search</span></div><div class="link" style="--i:3"></div>
+<div class="node" style="--i:4"><b>Answer</b><span>with citations</span></div>
+</div>
+<p class="note">The pipeline behind TalkToPDF, one of my projects below.</p>
+</header>
+
+<section aria-label="Highlights">
+<div class="stats">
+<div class="stat"><b>700+</b><span>DSA problems solved on LeetCode, CodeChef and Codeforces</span></div>
+<div class="stat"><b>50M+</b><span>users on the fintech platform I contributed to</span></div>
+<div class="stat"><b>50+</b><span>partner APIs integrated during my internship</span></div>
+<div class="stat"><b>#260</b><span>global rank of 21K+ in CodeChef Starters 130, Division 4</span></div>
+</div>
+</section>
+
+<section id="about">
+<h2>About</h2>
+<div class="about-grid">
+<div>
+<p class="about-lead">I build AI systems that stay grounded and backends that stay up.</p>
+<p class="about-text">I’m a Bachelor of Engineering student at Army Institute of Technology, Pune (GPA 8.13/10, graduating May 2027). I like backend work where correctness matters: async jobs, queues, caching, and APIs other teams depend on. Lately I’ve been turning that into GenAI products that answer from real data and ask a human before they act.</p>
+<div class="focus">
+<div class="fcard"><i>🔎</i><div><b>Grounded RAG</b><span>PDF processing, embeddings, Qdrant search, and cited answers that cut down hallucinations.</span></div></div>
+<div class="fcard"><i>🤖</i><div><b>Agentic AI</b><span>Multi-turn agent loops with function calling and MCP tools, with human approval for risky actions.</span></div></div>
+<div class="fcard"><i>⚙️</i><div><b>Production backends</b><span>Node.js microservices, Redis and BullMQ, and APIs on a platform serving 50M+ users.</span></div></div>
+</div>
+</div>
+<figure class="code" aria-label="Profile summary written as code">
+<div class="bar"><i></i><i></i><i></i></div>
+<pre><span class="c">// profile.js</span>
+<span class="k">const</span> aditya = {
+  role: <span class="s">"Backend + GenAI Engineer"</span>,
+  stack: [<span class="s">"Node.js"</span>, <span class="s">"Python"</span>, <span class="s">"Redis"</span>, <span class="s">"Qdrant"</span>],
+  building: [<span class="s">"RAG"</span>, <span class="s">"Agentic AI"</span>, <span class="s">"MCP"</span>],
+  principles: [
+    <span class="s">"ground every answer"</span>,
+    <span class="s">"human approves risky actions"</span>,
+    <span class="s">"ship it, then keep it stable"</span>
+  ],
+  location: <span class="s">"Pune, India"</span>,
+  openTo: <span class="s">"SDE, Backend, GenAI"</span>
+};</pre>
+</figure>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="job">
+<div class="when">Feb 2026 – Apr 2026</div>
+<div>
+<h3>Backend Developer Intern</h3>
+<div class="org">Paisabazaar (Policybazaar Group)</div>
+<ul class="tight">
+<li>Built Node.js utilities that generate PDFs and images dynamically, powering Credit Health Reports for a platform serving 50M+ users.</li>
+<li>Developed advanced filtering and customer-tracking systems for loan and credit products, supporting lead generation and integrations with 50+ partner APIs.</li>
+<li>Worked in a Scrum team on a microservices backend, collaborating with Product, Design, and Data to ship features reliably.</li>
+<li>Debugged API response and asynchronous-operation issues, improving the stability of production services.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="proj">
+<article class="card">
+<h3>TalkToPDF</h3>
+<p>A RAG-based PDF assistant with text and voice chat. It covers the full pipeline: PDF processing, embedding generation, Qdrant vector search, and context retrieval, returning document-grounded answers with citations.</p>
+<p>Includes JWT authentication, persistent chat history, streamed responses, and grounding safeguards that reduce hallucinated answers.</p>
+<div class="tags"><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">React</span><span class="tag">Gemini</span><span class="tag">Qdrant</span></div>
+<a class="more" href="https://github.com/54aditya" target="_blank" rel="noopener">View on GitHub</a>
+</article>
+<article class="card">
+<h3>Email-Agent</h3>
+<p>An autonomous email assistant on Gemini 2.5 Flash and Model Context Protocol. It runs multi-turn agentic loops with dynamic function calling to read, search, rank, and compose emails.</p>
+<p>A human-in-the-loop workflow requires your approval before sensitive actions like sending or trashing, backed by OAuth 2.0 and prompt-injection guardrails.</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">Gemini 2.5 Flash</span><span class="tag">MCP</span><span class="tag">Streamlit</span><span class="tag">OAuth 2.0</span></div>
+<div class="links"><a class="live" href="https://email-agent-6j71.onrender.com/" target="_blank" rel="noopener">Live demo</a><a class="more" href="https://github.com/54aditya" target="_blank" rel="noopener">View on GitHub</a></div>
+</article>
+<article class="card">
+<h3>Ticket-Inbox</h3>
+<p>A ticket inbox application written in JavaScript. The repository has the full source code and setup details.</p>
+<div class="tags"><span class="tag">JavaScript</span></div>
+<div class="links"><a class="live" href="https://ticket-inbox.vercel.app/" target="_blank" rel="noopener">Live demo</a><a class="more" href="https://github.com/54aditya/Ticket-Inbox" target="_blank" rel="noopener">View on GitHub</a></div>
+</article>
+<article class="card">
+<h3>Research-GPT</h3>
+<p>A research assistant project written in JavaScript. The repository has the full source code and setup details.</p>
+<div class="tags"><span class="tag">JavaScript</span></div>
+<div class="links"><a class="live" href="https://research-gpt-ashy.vercel.app/" target="_blank" rel="noopener">Live demo</a><a class="more" href="https://github.com/54aditya/Research-GPT" target="_blank" rel="noopener">View on GitHub</a></div>
+</article>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div><h3>Languages</h3><div class="tags"><span class="tag">C++</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">SQL</span></div></div>
+<div><h3>Backend</h3><div class="tags"><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">REST APIs</span><span class="tag">JWT</span><span class="tag">Redis</span><span class="tag">BullMQ</span><span class="tag">WebSockets/SSE</span></div></div>
+<div><h3>GenAI</h3><div class="tags"><span class="tag">LLMs</span><span class="tag">RAG</span><span class="tag">Agentic AI</span><span class="tag">Prompt engineering</span><span class="tag">Semantic search</span><span class="tag">Vector embeddings</span><span class="tag">LangChain</span><span class="tag">LangGraph</span></div></div>
+<div><h3>Databases</h3><div class="tags"><span class="tag">MongoDB</span><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">Cassandra</span><span class="tag">Qdrant</span></div></div>
+<div><h3>Frontend</h3><div class="tags"><span class="tag">HTML</span><span class="tag">React</span><span class="tag">Tailwind CSS</span></div></div>
+<div><h3>Tools and DevOps</h3><div class="tags"><span class="tag">Docker</span><span class="tag">Docker Compose</span><span class="tag">Git/GitHub</span><span class="tag">Postman</span><span class="tag">Vercel</span><span class="tag">Render</span></div></div>
+<div><h3>Fundamentals</h3><div class="tags"><span class="tag">DSA</span><span class="tag">OOP</span><span class="tag">DBMS</span></div></div>
+</div>
+</section>
+
+<section id="coding">
+<h2>Problem solving</h2>
+<div class="coding">
+<a href="https://leetcode.com/u/aditya_1207-/" target="_blank" rel="noopener"><b>LeetCode</b><span>aditya_1207-</span></a>
+<a href="https://codeforces.com/profile/_astya30041207" target="_blank" rel="noopener"><b>Codeforces</b><span>_astya30041207</span></a>
+<a href="https://www.codechef.com/users/adityarajyadav" target="_blank" rel="noopener"><b>CodeChef</b><span>adityarajyadav</span></a>
+<a href="https://www.hackerrank.com/profile/adityarajyadav11" target="_blank" rel="noopener"><b>HackerRank</b><span>adityarajyadav11</span></a>
+
+</div>
+<p class="achv">Solved 700+ DSA problems across LeetCode, CodeChef, and Codeforces, and ranked 260 globally among 21K+ participants in CodeChef Starters 130 (Division 4).</p>
+</section>
+
+<footer id="contact">
+<h2>Let’s work together</h2>
+<p>I’m open to SDE, Backend, and GenAI Engineer roles. The quickest way to reach me is email.</p>
+<div class="btns"><a class="btn primary" href="mailto:adityarajyadav1207@gmail.com">adityarajyadav1207@gmail.com</a><a class="btn" href="tel:+919140992004">+91 91409 92004</a></div>
+<p class="small">Based in Pune, Maharashtra, India.</p>
+</footer>
+</div>
+</body>
+</html>
